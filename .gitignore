@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.zip
+.local*
+Osamah-Portfolio.html
+.vercel/
+.env*
