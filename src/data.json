@@ -1,0 +1,282 @@
+{
+  "tr": {
+    "dark": "KOYU MOD",
+    "light": "AÇIK MOD",
+    "skills": "Yetenekler",
+    "projects": "Projeler",
+    "profile": "Profil",
+    "about": "Hakkımda",
+    "loading": "Projeler yükleniyor…",
+    "error": "Bağlantı kurulamadı. Kayıtlı projeler gösteriliyor.",
+    "retry": "Tekrar dene",
+    "visit": "Siteye git",
+    "projectList": [
+      {
+        "id": "tasks",
+        "name": "Çalışma Listem",
+        "description": "Günlük çalışma görevlerini ekleyip tamamlayabildiğim küçük bir uygulama. Liste tarayıcıda saklanıyor.",
+        "homepage": "/tasks",
+        "tags": [
+          "react",
+          "css",
+          "localStorage"
+        ]
+      },
+      {
+        "id": "quiz",
+        "name": "JavaScript Testi",
+        "description": "JavaScript ve React konularını tekrar etmek için beş soruluk bir test. Sonunda doğru cevapları görebilirsiniz.",
+        "homepage": "/quiz",
+        "tags": [
+          "react",
+          "css",
+          "useState"
+        ]
+      }
+    ],
+    "skip": "İçeriğe geç",
+    "questions": [
+      {
+        "q": "Bir diziyi dönüştürmek için hangi metot kullanılır?",
+        "a": [
+          "map",
+          "push",
+          "pop"
+        ],
+        "correct": 0
+      },
+      {
+        "q": "React’te değişen veriyi hangi hook tutar?",
+        "a": [
+          "useEffect",
+          "useState",
+          "useContext"
+        ],
+        "correct": 1
+      },
+      {
+        "q": "=== neyi karşılaştırır?",
+        "a": [
+          "Sadece değeri",
+          "Sadece türü",
+          "Değeri ve türü"
+        ],
+        "correct": 2
+      },
+      {
+        "q": "Bir component’a veri nasıl aktarılır?",
+        "a": [
+          "props",
+          "CSS",
+          "HTML yorumları"
+        ],
+        "correct": 0
+      },
+      {
+        "q": "localStorage verileri ne zaman silinir?",
+        "a": [
+          "Her render’da",
+          "Sayfa yenilenince",
+          "Silinene kadar saklanır"
+        ],
+        "correct": 2
+      }
+    ],
+    "demo": {
+      "practice": "JAVASCRIPT ALIŞTIRMASI",
+      "quiz": "Kendini dene",
+      "correct": "Doğru cevap",
+      "again": "Tekrar başla",
+      "question": "Soru",
+      "choose": "Cevabını seç",
+      "results": "Sonuçları gör",
+      "next": "Sonraki",
+      "study": "GÜNLÜK ÇALIŞMA LİSTEM",
+      "today": "Bugün ne çalışalım?",
+      "newTask": "Yeni görev",
+      "example": "Örneğin: Array metotlarını tekrar et",
+      "add": "Ekle",
+      "remaining": "görev kaldı",
+      "all": "Tümü",
+      "active": "Yapılacak",
+      "done": "Tamamlanan",
+      "remove": " görevini sil",
+      "delete": "Sil",
+      "first": "İlk görevini ekleyerek başlayabilirsin."
+    },
+    "title": "Frontend geliştiricisiyim.",
+    "intro": "Ben Osamah. React ile ders çalışırken kullandığım araçları geliştiriyorum.",
+    "basic": "Temel Bilgiler",
+    "bio": [
+      "Bilgisayar programcılığı eğitiminin ardından Sakarya Üniversitesi’nde Yeni Medya ve İletişim okumaya başladım.",
+      "Workintech’te öğrendiklerimi küçük uygulamalara dönüştürüyorum. Aşağıdaki iki projeyi çalışma planımı düzenlemek ve kendimi sınamak için hazırladım."
+    ],
+    "facts": [
+      [
+        "Adım",
+        "Osamah Abbood"
+      ],
+      [
+        "Şehir",
+        "Sakarya"
+      ],
+      [
+        "Eğitim",
+        "Sakarya Üniversitesi"
+      ],
+      [
+        "İlgi alanı",
+        "Frontend, UI"
+      ]
+    ],
+    "footer": "Bana ulaşın!",
+    "note": "Bir proje fikriniz ya da çalışmalarım hakkında bir sorunuz varsa bana yazın.",
+    "top": "Başa dön",
+    "copy": "E-posta adresini kopyala",
+    "copied": "Adres kopyalandı",
+    "failed": "Adres kopyalanamadı",
+    "desk": "Dizüstü bilgisayar ve çalışma masası",
+    "switchLang": "ENGLISH",
+    "source": "Kodu indir"
+  },
+  "en": {
+    "dark": "DARK MODE",
+    "light": "LIGHT MODE",
+    "skills": "Skills",
+    "projects": "Projects",
+    "profile": "Profile",
+    "about": "About me",
+    "loading": "Loading projects…",
+    "error": "Connection failed. Showing local projects.",
+    "retry": "Try again",
+    "visit": "View site",
+    "projectList": [
+      {
+        "id": "tasks",
+        "name": "Study Tasks",
+        "description": "A small app for adding and completing study tasks. The list is saved in the browser.",
+        "homepage": "/tasks",
+        "tags": [
+          "react",
+          "css",
+          "localStorage"
+        ]
+      },
+      {
+        "id": "quiz",
+        "name": "JavaScript Quiz",
+        "description": "Five questions to review JavaScript and React, with answers and a score at the end.",
+        "homepage": "/quiz",
+        "tags": [
+          "react",
+          "css",
+          "useState"
+        ]
+      }
+    ],
+    "skip": "Skip to content",
+    "questions": [
+      {
+        "q": "Which method maps each array element to a new value?",
+        "a": [
+          "map",
+          "push",
+          "pop"
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Which hook stores local component state?",
+        "a": [
+          "useEffect",
+          "useState",
+          "useContext"
+        ],
+        "correct": 1
+      },
+      {
+        "q": "What does === compare?",
+        "a": [
+          "Only value",
+          "Only type",
+          "Value and type"
+        ],
+        "correct": 2
+      },
+      {
+        "q": "How do you pass data to a component?",
+        "a": [
+          "props",
+          "CSS",
+          "HTML comments"
+        ],
+        "correct": 0
+      },
+      {
+        "q": "How long does localStorage keep data?",
+        "a": [
+          "One render",
+          "Until reload",
+          "Until cleared"
+        ],
+        "correct": 2
+      }
+    ],
+    "demo": {
+      "practice": "JAVASCRIPT PRACTICE",
+      "quiz": "Test yourself",
+      "correct": "Correct answer",
+      "again": "Try again",
+      "question": "Question",
+      "choose": "Choose your answer",
+      "results": "See results",
+      "next": "Next",
+      "study": "DAILY STUDY LIST",
+      "today": "What shall we study today?",
+      "newTask": "New task",
+      "example": "Review array methods",
+      "add": "Add",
+      "remaining": "left to do",
+      "all": "All",
+      "active": "Active",
+      "done": "Completed",
+      "remove": " — delete",
+      "delete": "Delete",
+      "first": "Start by adding your first task."
+    },
+    "title": "I am a Frontend Developer...",
+    "intro": "I’m Osamah. I build small React tools to plan my study sessions and practice what I learn.",
+    "basic": "Basic Information",
+    "bio": [
+      "After studying computer programming, I started a degree in New Media and Communication at Sakarya University.",
+      "At Workintech, I turn lessons into small apps. I built the two projects below to organize my study sessions and check my progress."
+    ],
+    "facts": [
+      [
+        "Name",
+        "Osamah Abbood"
+      ],
+      [
+        "City",
+        "Sakarya"
+      ],
+      [
+        "Education",
+        "Sakarya University"
+      ],
+      [
+        "Focus",
+        "Frontend, UI"
+      ]
+    ],
+    "footer": "Send me a message!",
+    "note": "Have a project in mind or a question about my work? Get in touch.",
+    "top": "Back to top",
+    "copy": "Copy email address",
+    "copied": "Email copied",
+    "failed": "Could not copy email",
+    "desk": "Laptop on a work desk",
+    "switchLang": "TÜRKÇE’YE GEÇ",
+    "source": "Download code"
+  }
+}
