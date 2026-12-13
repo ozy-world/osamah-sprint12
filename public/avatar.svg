@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 480">
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#272071"/><stop offset="1" stop-color="#7260ed"/></linearGradient></defs>
+<rect width="500" height="480" fill="url(#g)"/>
+<g fill="none" stroke="#d9d7ff" opacity=".42" transform="translate(250 240) rotate(-35)">
+<ellipse rx="175" ry="170" transform="rotate(0)"/><ellipse rx="180" ry="164" transform="rotate(5)"/><ellipse rx="185" ry="158" transform="rotate(10)"/><ellipse rx="190" ry="152" transform="rotate(15)"/><ellipse rx="195" ry="146" transform="rotate(20)"/><ellipse rx="200" ry="140" transform="rotate(25)"/><ellipse rx="205" ry="134" transform="rotate(30)"/><ellipse rx="210" ry="128" transform="rotate(35)"/><ellipse rx="215" ry="122" transform="rotate(40)"/><ellipse rx="220" ry="116" transform="rotate(45)"/><ellipse rx="225" ry="110" transform="rotate(50)"/><ellipse rx="230" ry="104" transform="rotate(55)"/><ellipse rx="235" ry="98" transform="rotate(60)"/><ellipse rx="240" ry="92" transform="rotate(65)"/><ellipse rx="245" ry="86" transform="rotate(70)"/><ellipse rx="250" ry="80" transform="rotate(75)"/><ellipse rx="255" ry="74" transform="rotate(80)"/><ellipse rx="260" ry="68" transform="rotate(85)"/>
+</g><text x="250" y="275" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="100" fill="white">OA</text></svg>
